@@ -1,0 +1,15 @@
+# Model weights (multi-GB, download via HuggingFace — see README)
+DiT/
+
+# Large evaluation tensor caches
+results/**/cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Editor
+.vscode/
+*.swp

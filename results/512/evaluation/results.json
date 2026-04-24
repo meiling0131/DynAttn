@@ -1,0 +1,30 @@
+{
+  "flash": {
+    "mean_latency": 9.72097254594167,
+    "speedup": 1.0,
+    "mean_linear_ratio": 0.0,
+    "lpips_vs_flash": 0.0,
+    "fid_vs_flash": -0.00014911232587787445
+  },
+  "linear": {
+    "mean_latency": 7.2020243906974795,
+    "speedup": 1.3497555712943432,
+    "mean_linear_ratio": 1.0,
+    "lpips_vs_flash": 0.8422345551848411,
+    "fid_vs_flash": 289.89379323794014
+  },
+  "heuristic": {
+    "mean_latency": 7.156614108085632,
+    "speedup": 1.3583200657638916,
+    "mean_linear_ratio": 0.6999999999999967,
+    "lpips_vs_flash": 0.8463578320542972,
+    "fid_vs_flash": 288.046808289967
+  },
+  "rl_router": {
+    "mean_latency": 7.419147609869639,
+    "speedup": 1.3102546353182043,
+    "mean_linear_ratio": 0.07153333333333334,
+    "lpips_vs_flash": 0.13011209337170537,
+    "fid_vs_flash": 21.21860520745933
+  }
+}
